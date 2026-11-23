@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: sisupapi <sisupapi@student.42.fr>          +#+  +:+       +#+        */
+/*   By: pa-duk <pa-duk@student.42.fr>              +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/21 22:08:12 by sisupapi          #+#    #+#             */
-/*   Updated: 2026/11/23 15:42:50 by sisupapi         ###   ########.fr       */
+/*   Updated: 2026/11/23 18:57:01 by pa-duk           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,8 +32,10 @@ typedef struct s_stack
 
 t_node	*create_node(int value);
 t_stack	*create_stack(void);
-t_stack	*push(t_stack *stack, int value);
+t_stack	*push_node(t_stack *stack, t_node *node);
+t_stack	*reverse_push_node(t_stack *stack, t_node *node);
 t_node	*pop(t_stack *stack);
+t_node	*reverse_pop(t_stack *stack);
 void	free_stack(t_stack *stack);
 void	print_string(char *str, int fd);
 void	print_int(int number, int fd);
